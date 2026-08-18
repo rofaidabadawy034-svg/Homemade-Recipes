@@ -628,7 +628,7 @@ const recipes = [
     ========================================================= */
 
    {
-    id: 1,
+    id: 11,
     category: "Pasta",
     name: {
         en: "Creamy Chicken Pasta",
@@ -688,7 +688,7 @@ const recipes = [
 },
 
 {
-    id: 2,
+    id: 12,
     category: "Pasta",
     name: {
         en: "Spaghetti Bolognese",
@@ -752,7 +752,7 @@ const recipes = [
 },
 
 {
-    id: 3,
+    id: 13,
     category: "Pasta",
     name: {
         en: "Mac and Cheese",
@@ -812,7 +812,7 @@ const recipes = [
 },
 
 {
-    id: 4,
+    id: 14,
     category: "Pasta",
     name: {
         en: "Penne Arrabbiata",
@@ -872,7 +872,7 @@ const recipes = [
 },
 
 {
-    id: 5,
+    id: 15,
     category: "Pasta",
     name: {
         en: "Lasagna",
@@ -932,7 +932,7 @@ const recipes = [
 },
 
 {
-    id: 6,
+    id: 16,
     category: "Pasta",
     name: {
         en: "Pesto Pasta",
@@ -992,7 +992,7 @@ const recipes = [
 },
 
 {
-    id: 7,
+    id: 17,
     category: "Pasta",
     name: {
         en: "Tuna Pasta",
@@ -1052,7 +1052,7 @@ const recipes = [
 },
 
 {
-    id: 8,
+    id: 18,
     category: "Pasta",
     name: {
         en: "Shrimp Alfredo Pasta",
@@ -1112,7 +1112,7 @@ const recipes = [
 },
 
 {
-    id: 9,
+    id: 19,
     category: "Pasta",
     name: {
         en: "Creamy Mushroom Pasta",
@@ -1172,7 +1172,7 @@ const recipes = [
 },
 
 {
-    id: 10,
+    id: 20,
     category: "Pasta",
     name: {
         en: "Tomato Basil Pasta",
@@ -1236,7 +1236,7 @@ const recipes = [
 },
 
 {
-    id: 11,
+    id: 21,
     category: "Pasta",
     name: {
         en: "Pasta Sandwich",
@@ -1301,7 +1301,7 @@ const recipes = [
     ========================================================= */
 
     {
-    id: 1,
+    id: 22,
     category: "Main Dishes",
     name: {
         en: "Margherita Pizza",
@@ -1353,7 +1353,7 @@ const recipes = [
 },
 
 {
-    id: 2,
+    id: 23,
     category: "Main Dishes",
     name: {
         en: "Chicken Shawarma",
@@ -1409,7 +1409,7 @@ const recipes = [
 },
 
 {
-    id: 3,
+    id: 24,
     category: "Main Dishes",
     name: {
         en: "Chicken Biryani",
@@ -1467,7 +1467,7 @@ const recipes = [
 },
 
 {
-    id: 4,
+    id: 25,
     category: "Main Dishes",
     name: {
         en: "Beef Burger",
@@ -1525,7 +1525,7 @@ const recipes = [
 },
 
 {
-    id: 5,
+    id: 26,
     category: "Main Dishes",
     name: {
         en: "Chicken Fajitas",
@@ -1583,7 +1583,7 @@ const recipes = [
 },
 
 {
-    id: 6,
+    id: 27,
     category: "Main Dishes",
     name: {
         en: "Beef Steak",
@@ -1639,7 +1639,7 @@ const recipes = [
 },
 
 {
-    id: 7,
+    id: 28,
     category: "Main Dishes",
     name: {
         en: "Chicken Parmesan",
@@ -1697,7 +1697,7 @@ const recipes = [
 },
 
 {
-    id: 8,
+    id: 29,
     category: "Main Dishes",
     name: {
         en: "Chicken Kebab",
@@ -1755,7 +1755,7 @@ const recipes = [
 },
 
 {
-    id: 9,
+    id: 30,
     category: "Main Dishes",
     name: {
         en: "Chicken Tikka",
@@ -1813,7 +1813,7 @@ const recipes = [
 },
 
 {
-    id: 10,
+    id: 31,
     category: "Main Dishes",
     name: {
         en: "Beef Kofta",
@@ -1875,7 +1875,7 @@ const recipes = [
     ========================================================= */
 
     {
-    id: 1,
+    id: 32,
     category: "Breakfast",
     name: {
         en: "Fluffy Pancakes",
@@ -1927,7 +1927,7 @@ const recipes = [
 },
 
 {
-    id: 2,
+    id: 33,
     category: "Breakfast",
     name: {
         en: "French Toast",
@@ -1983,7 +1983,7 @@ const recipes = [
 },
 
 {
-    id: 3,
+    id: 34,
     category: "Breakfast",
     name: {
         en: "Cheese Omelette",
@@ -2043,7 +2043,7 @@ const recipes = [
 },
 
 {
-    id: 4,
+    id: 35,
     category: "Breakfast",
     name: {
         en: "Egg and Cheese Sandwich",
@@ -2101,7 +2101,7 @@ const recipes = [
 },
 
 {
-    id: 5,
+    id: 36,
     category: "Breakfast",
     name: {
         en: "Avocado Toast",
@@ -2159,7 +2159,7 @@ const recipes = [
 },
 
 {
-    id: 6,
+    id: 37,
     category: "Breakfast",
     name: {
         en: "Egg Shakshuka",
@@ -2219,7 +2219,7 @@ const recipes = [
 },
 
 {
-    id: 7,
+    id: 38,
     category: "Breakfast",
     name: {
         en: "French Omelette",
@@ -2273,7 +2273,7 @@ const recipes = [
 },
 
 {
-    id: 8,
+    id: 39,
     category: "Breakfast",
     name: {
         en: "French Crepes",
@@ -2333,7 +2333,7 @@ const recipes = [
 },
 
 {
-    id: 9,
+    id: 40,
     category: "Breakfast",
     name: {
         en: "Foul with Olive Oil",
@@ -2391,7 +2391,7 @@ const recipes = [
 },
 
 {
-    id: 10,
+    id: 41,
     category: "Breakfast",
     name: {
         en: "French Toast with Banana",
@@ -2449,7 +2449,7 @@ const recipes = [
 },
 
 {
-    id: 11,
+    id: 42,
     category: "Breakfast",
     name: {
         en: "Taameya",
@@ -2514,7 +2514,7 @@ const recipes = [
     ========================================================= */
 
     {
-    id: 1,
+    id: 43,
     category: "Pastries",
     name: {
         en: "Cinnamon Rolls",
@@ -2574,7 +2574,7 @@ const recipes = [
 },
 
 {
-    id: 2,
+    id: 44,
     category: "Pastries",
     name: {
         en: "Chocolate Croissants",
@@ -2628,7 +2628,7 @@ const recipes = [
 },
 
 {
-    id: 3,
+    id: 45,
     category: "Pastries",
     name: {
         en: "Apple Turnovers",
@@ -2686,7 +2686,7 @@ const recipes = [
 },
 
 {
-    id: 4,
+    id: 46,
     category: "Pastries",
     name: {
         en: "Cheese Danish",
@@ -2744,7 +2744,7 @@ const recipes = [
 },
 
 {
-    id: 5,
+    id: 47,
     category: "Pastries",
     name: {
         en: "Chocolate Puff Pastry",
@@ -2798,7 +2798,7 @@ const recipes = [
 },
 
 {
-    id: 6,
+    id: 48,
     category: "Pastries",
     name: {
         en: "Mini Pizza Pastries",
@@ -2856,7 +2856,7 @@ const recipes = [
 },
 
 {
-    id: 7,
+    id: 49,
     category: "Pastries",
     name: {
         en: "Garlic Bread",
@@ -2916,7 +2916,7 @@ const recipes = [
 },
 
 {
-    id: 8,
+    id: 50,
     category: "Pastries",
     name: {
         en: "Cheese Puffs",
@@ -2970,7 +2970,7 @@ const recipes = [
 },
 
 {
-    id: 9,
+    id: 51,
     category: "Pastries",
     name: {
         en: "Jam Danish",
@@ -3024,7 +3024,7 @@ const recipes = [
 },
 
 {
-    id: 10,
+    id: 52,
     category: "Pastries",
     name: {
         en: "Chocolate Danish",
@@ -3085,7 +3085,7 @@ const recipes = [
 ========================================================= */
 
 {
-    id: 1,
+    id: 53,
     category: "Drinks",
     name: {
         en: "Fresh Lemonade",
@@ -3135,7 +3135,7 @@ const recipes = [
 },
 
 {
-    id: 2,
+    id: 54,
     category: "Drinks",
     name: {
         en: "Strawberry Smoothie",
@@ -3187,7 +3187,7 @@ const recipes = [
 },
 
 {
-    id: 3,
+    id: 55,
     category: "Drinks",
     name: {
         en: "Mango Smoothie",
@@ -3239,7 +3239,7 @@ const recipes = [
 },
 
 {
-    id: 4,
+    id: 56,
     category: "Drinks",
     name: {
         en: "Iced Coffee",
@@ -3291,7 +3291,7 @@ const recipes = [
 },
 
 {
-    id: 5,
+    id: 57,
     category: "Drinks",
     name: {
         en: "Hot Chocolate",
@@ -3343,7 +3343,7 @@ const recipes = [
 },
 
 {
-    id: 6,
+    id: 58,
     category: "Drinks",
     name: {
         en: "Banana Milkshake",
@@ -3395,7 +3395,7 @@ const recipes = [
 },
 
 {
-    id: 7,
+    id: 59,
     category: "Drinks",
     name: {
         en: "Fresh Orange Juice",
@@ -3443,7 +3443,7 @@ const recipes = [
 },
 
 {
-    id: 8,
+    id: 60,
     category: "Drinks",
     name: {
         en: "Iced Matcha Latte",
@@ -3501,7 +3501,7 @@ const recipes = [
 },
 
 {
-    id: 9,
+    id: 61,
     category: "Drinks",
     name: {
         en: "Peach Iced Tea",
@@ -3559,7 +3559,7 @@ const recipes = [
 },
 
 {
-    id: 10,
+    id: 62,
     category: "Drinks",
     name: {
         en: "Caramel Latte",
@@ -3617,7 +3617,7 @@ const recipes = [
 ========================================================= */
 
 {
-    id: 1,
+    id: 63,
     category: "Popular Egyptian Food",
     name: {
         en: "Koshari",
@@ -3681,7 +3681,7 @@ const recipes = [
 },
 
 {
-    id: 2,
+    id: 64,
     category: "Popular Egyptian Food",
     name: {
         en: "Egyptian Sayadeya",
@@ -3745,7 +3745,7 @@ const recipes = [
 },
 
 {
-    id: 3,
+    id: 65,
     category: "Popular Egyptian Food",
     name: {
         en: "Molokhia",
@@ -3805,7 +3805,7 @@ const recipes = [
 },
 
 {
-    id: 4,
+    id: 66,
     category: "Popular Egyptian Food",
     name: {
         en: "Mahshi",
@@ -3869,7 +3869,7 @@ const recipes = [
 },
 
 {
-    id: 5,
+    id: 67,
     category: "Popular Egyptian Food",
     name: {
         en: "Fatta",
@@ -3933,7 +3933,7 @@ const recipes = [
 },
 
 {
-    id: 6,
+    id: 68,
     category: "Popular Egyptian Food",
     name: {
         en: "Kebda Eskandarani",
@@ -3993,7 +3993,7 @@ const recipes = [
 },
 
 {
-    id: 7,
+    id: 69,
     category: "Popular Egyptian Food",
     name: {
         en: "Feteer Meshaltet",
@@ -4053,7 +4053,7 @@ const recipes = [
 },
 
 {
-    id: 8,
+    id: 70,
     category: "Popular Egyptian Food",
     name: {
         en: "Hawawshi",
@@ -4113,7 +4113,7 @@ const recipes = [
 },
 
 {
-    id: 9,
+    id: 71,
     category: "Popular Egyptian Food",
     name: {
         en: "Egyptian Kofta",
@@ -4178,7 +4178,7 @@ const recipes = [
 
 
 {
-    id: 10,
+    id: 72,
     category: "Popular Egyptian Food",
     name: {
         en: "Egyptian Grilled Chicken",
