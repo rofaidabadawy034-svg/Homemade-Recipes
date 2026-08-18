@@ -1,0 +1,1765 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+
+    --cream: #fffaf3;
+
+    --white: #ffffff;
+
+    --brown: #70462b;
+
+    --brown-dark: #422617;
+
+    --orange: #d9904b;
+
+    --orange-light: #f4dfc8;
+
+    --text: #34251d;
+
+    --muted: #8c7b70;
+
+    --border: #eaded2;
+
+    --shadow:
+        0 12px 35px rgba(70, 40, 20, 0.09);
+
+}
+
+
+body {
+
+    font-family:
+        "DM Sans",
+        sans-serif;
+
+    background:
+        var(--cream);
+
+    color:
+        var(--text);
+
+    transition:
+        .3s;
+
+}
+
+
+button,
+input {
+
+    font-family:
+        inherit;
+
+}
+
+
+button {
+
+    border: none;
+
+    cursor: pointer;
+
+}
+
+
+.hidden {
+
+    display: none !important;
+
+}
+
+
+/* ===============================
+   GENERAL
+================================ */
+
+.primary-btn {
+
+    background:
+        var(--brown);
+
+    color:
+        white;
+
+    padding:
+        14px 27px;
+
+    border-radius:
+        30px;
+
+    font-weight:
+        700;
+
+    transition:
+        .3s;
+
+}
+
+
+.primary-btn:hover {
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        var(--shadow);
+
+}
+
+
+.outline-btn {
+
+    background:
+        transparent;
+
+    color:
+        var(--brown);
+
+    border:
+        1px solid var(--brown);
+
+    padding:
+        11px 22px;
+
+    border-radius:
+        30px;
+
+    font-weight:
+        600;
+
+}
+
+
+.full {
+
+    width:
+        100%;
+
+}
+
+
+.back-btn {
+
+    background:
+        transparent;
+
+    color:
+        var(--brown);
+
+    margin-bottom:
+        25px;
+
+    font-weight:
+        600;
+
+}
+
+
+/* ===============================
+   LANDING
+================================ */
+
+.landing-page {
+
+    min-height:
+        100vh;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            rgba(255,250,243,.98),
+            rgba(255,250,243,.72),
+            rgba(255,250,243,.12)
+        ),
+
+        url("https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=2000&q=85");
+
+    background-size:
+        cover;
+
+    background-position:
+        center;
+
+}
+
+
+.landing-nav {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    padding:
+        25px 7%;
+
+}
+
+
+.brand {
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        25px;
+
+    font-weight:
+        700;
+
+    color:
+        var(--brown);
+
+}
+
+
+.hero {
+
+    min-height:
+        calc(100vh - 90px);
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    padding:
+        0 7%;
+
+}
+
+
+.hero-content {
+
+    max-width:
+        620px;
+
+}
+
+
+.eyebrow {
+
+    color:
+        var(--orange);
+
+    font-size:
+        12px;
+
+    letter-spacing:
+        2px;
+
+    font-weight:
+        700;
+
+}
+
+
+.hero h1 {
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(
+            48px,
+            7vw,
+            82px
+        );
+
+    line-height:
+        1.03;
+
+    margin:
+        18px 0 25px;
+
+}
+
+
+.hero h1 span {
+
+    color:
+        var(--brown);
+
+}
+
+
+.hero p {
+
+    color:
+        var(--muted);
+
+    font-size:
+        18px;
+
+    line-height:
+        1.8;
+
+    margin-bottom:
+        30px;
+
+}
+
+
+/* ===============================
+   LOGIN
+================================ */
+
+.login-page {
+
+    min-height:
+        100vh;
+
+    display:
+        flex;
+
+    justify-content:
+        center;
+
+    align-items:
+        center;
+
+    padding:
+        20px;
+
+}
+
+
+.login-card {
+
+    background:
+        white;
+
+    width:
+        100%;
+
+    max-width:
+        450px;
+
+    padding:
+        45px;
+
+    border-radius:
+        25px;
+
+    box-shadow:
+        var(--shadow);
+
+}
+
+
+.login-brand {
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    color:
+        var(--brown);
+
+    font-size:
+        25px;
+
+    margin-bottom:
+        30px;
+
+}
+
+
+.login-card h2 {
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        38px;
+
+    margin-bottom:
+        7px;
+
+}
+
+
+.login-subtitle {
+
+    color:
+        var(--muted);
+
+    margin-bottom:
+        30px;
+
+}
+
+
+.login-card label {
+
+    display:
+        block;
+
+    font-weight:
+        600;
+
+    margin:
+        18px 0 8px;
+
+}
+
+
+.login-card input {
+
+    width:
+        100%;
+
+    padding:
+        14px;
+
+    border:
+        1px solid var(--border);
+
+    border-radius:
+        12px;
+
+    outline:
+        none;
+
+}
+
+
+.login-card input:focus {
+
+    border-color:
+        var(--orange);
+
+}
+
+
+/* ===============================
+   NAVBAR
+================================ */
+
+.navbar {
+
+    direction: ltr;
+
+    position:
+        sticky;
+
+    top:
+        0;
+
+    z-index:
+        100;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    gap:
+        20px;
+
+    padding:
+        17px 5%;
+
+    background:
+        rgba(255,250,243,.94);
+
+    backdrop-filter:
+        blur(12px);
+
+    border-bottom:
+        1px solid var(--border);
+
+}
+
+
+.navbar nav {
+
+    direction: ltr;
+
+    display:
+        flex;
+
+    gap:
+        5px;
+
+}
+
+
+.navbar nav button,
+.nav-actions button {
+
+    background:
+        transparent;
+
+    color:
+        var(--text);
+
+    padding:
+        9px 11px;
+
+    border-radius:
+        9px;
+
+}
+
+
+.navbar nav button:hover {
+
+    background:
+        var(--orange-light);
+
+}
+
+
+.nav-actions {
+
+    display:
+        flex;
+
+    gap:
+        5px;
+
+}
+
+
+/* ===============================
+   MAIN
+================================ */
+
+main {
+
+    width:
+        min(1400px, 90%);
+
+    margin:
+        auto;
+
+    padding:
+        55px 0;
+
+}
+
+
+.welcome {
+
+    margin-bottom:
+        30px;
+
+}
+
+
+.welcome h1 {
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(
+            38px,
+            5vw,
+            58px
+        );
+
+    margin:
+        10px 0;
+
+}
+
+
+.welcome h1 span {
+
+    color:
+        var(--brown);
+
+}
+
+
+.welcome p {
+
+    color:
+        var(--muted);
+
+}
+
+
+/* ===============================
+   SEARCH
+================================ */
+
+.search-box {
+
+    position:
+        relative;
+
+    margin-bottom:
+        45px;
+
+}
+
+
+.search-box input {
+
+    width:
+        100%;
+
+    padding:
+        18px 55px 18px 20px;
+
+    border:
+        1px solid var(--border);
+
+    border-radius:
+        15px;
+
+    background:
+        white;
+
+    font-size:
+        16px;
+
+    outline:
+        none;
+
+}
+
+
+.search-box span {
+
+    position:
+        absolute;
+
+    right:
+        20px;
+
+    top:
+        50%;
+
+    transform:
+        translateY(-50%);
+
+}
+
+
+/* ===============================
+   CATEGORIES
+================================ */
+
+.section-title h2,
+.section-heading h2 {
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+}
+
+
+.categories {
+
+    display:
+        flex;
+
+    gap:
+        10px;
+
+    overflow-x:
+        auto;
+
+    padding:
+        15px 0 30px;
+
+}
+
+
+.category-btn {
+
+    flex:
+        0 0 auto;
+
+    background:
+        white;
+
+    border:
+        1px solid var(--border);
+
+    color:
+        var(--text);
+
+    padding:
+        10px 18px;
+
+    border-radius:
+        30px;
+
+}
+
+
+.category-btn:hover,
+.category-btn.active {
+
+    background:
+        var(--brown);
+
+    color:
+        white;
+
+}
+
+
+.section-heading {
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+    margin:
+        25px 0;
+
+}
+
+
+.text-btn {
+
+    background:
+        transparent;
+
+    color:
+        var(--brown);
+
+    font-weight:
+        700;
+
+}
+
+
+/* ===============================
+   GRID
+================================ */
+
+.recipe-grid {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(
+                250px,
+                1fr
+            )
+        );
+
+    gap:
+        25px;
+
+}
+
+
+/* ===============================
+   RECIPE CARD
+================================ */
+
+.recipe-card {
+
+    background:
+        white;
+
+    border-radius:
+        20px;
+
+    overflow:
+        hidden;
+
+    box-shadow:
+        var(--shadow);
+
+    transition:
+        .3s;
+
+}
+
+
+.recipe-card:hover {
+
+    transform:
+        translateY(-6px);
+
+}
+
+
+.recipe-img {
+
+    position:
+        relative;
+
+    height:
+        240px;
+
+}
+
+
+.recipe-img img {
+
+    width:
+        100%;
+
+    height:
+        100%;
+
+    object-fit:
+        cover;
+
+}
+
+
+.save-btn {
+
+    position:
+        absolute;
+
+    right:
+        15px;
+
+    top:
+        15px;
+
+    width:
+        42px;
+
+    height:
+        42px;
+
+    border-radius:
+        50%;
+
+    background:
+        rgba(255,255,255,.95);
+
+    font-size:
+        21px;
+
+}
+
+
+.recipe-info {
+
+    padding:
+        20px;
+
+}
+
+
+.recipe-info small {
+
+    color:
+        var(--orange);
+
+    font-weight:
+        700;
+
+    text-transform:
+        uppercase;
+
+}
+
+
+.recipe-info h3 {
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        24px;
+
+    margin:
+        8px 0;
+
+}
+
+
+.meta {
+
+    display:
+        flex;
+
+    gap:
+        15px;
+
+    color:
+        var(--muted);
+
+    font-size:
+        14px;
+
+    margin:
+        12px 0 18px;
+
+}
+
+
+.view-btn {
+
+    width:
+        100%;
+
+    padding:
+        12px;
+
+    background:
+        var(--orange-light);
+
+    color:
+        var(--brown);
+
+    border-radius:
+        10px;
+
+    font-weight:
+        700;
+
+}
+
+
+/* ===============================
+   PAGE HEADING
+================================ */
+
+.page-heading {
+
+    margin-bottom:
+        30px;
+
+}
+
+
+.page-heading h1 {
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(
+            40px,
+            6vw,
+            65px
+        );
+
+    margin:
+        8px 0;
+
+}
+
+
+.page-heading p {
+
+    color:
+        var(--muted);
+
+}
+
+
+/* ===============================
+   RECIPE DETAILS
+================================ */
+
+.detail-header {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        1.1fr .9fr;
+
+    gap:
+        55px;
+
+    align-items:
+        center;
+
+    margin:
+        30px 0 70px;
+
+}
+
+
+.detail-header img {
+
+    width:
+        100%;
+
+    height:
+        500px;
+
+    object-fit:
+        cover;
+
+    border-radius:
+        25px;
+
+}
+
+
+.detail-category {
+
+    color:
+        var(--orange);
+
+    font-weight:
+        700;
+
+    text-transform:
+        uppercase;
+
+}
+
+
+.detail-header h1 {
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(
+            40px,
+            5vw,
+            70px
+        );
+
+    margin:
+        15px 0;
+
+}
+
+
+.detail-content {
+
+    max-width:
+        900px;
+
+    margin:
+        auto;
+
+}
+
+
+.detail-content h2 {
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        32px;
+
+    margin-bottom:
+        25px;
+
+}
+
+
+/* INGREDIENTS */
+
+.ingredients {
+
+    display:
+        grid;
+
+    gap:
+        12px;
+
+    margin-bottom:
+        25px;
+
+}
+
+
+.ingredient {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        12px;
+
+    background:
+        white;
+
+    border:
+        1px solid var(--border);
+
+    border-radius:
+        12px;
+
+    padding:
+        15px;
+
+}
+
+
+.ingredient-quantity {
+
+    margin-left:
+        auto;
+
+    color:
+        var(--brown);
+
+    font-weight:
+        700;
+
+}
+
+
+/* STEPS */
+
+.steps {
+
+    margin-top:
+        60px;
+
+}
+
+
+.step {
+
+    display:
+        flex;
+
+    gap:
+        18px;
+
+    margin-bottom:
+        28px;
+
+}
+
+
+.step-number {
+
+    flex:
+        0 0 42px;
+
+    width:
+        42px;
+
+    height:
+        42px;
+
+    display:
+        flex;
+
+    justify-content:
+        center;
+
+    align-items:
+        center;
+
+    border-radius:
+        50%;
+
+    background:
+        var(--brown);
+
+    color:
+        white;
+
+    font-weight:
+        700;
+
+}
+
+
+.step p {
+
+    line-height:
+        1.8;
+
+    color:
+        var(--muted);
+
+}
+
+
+/* ===============================
+   SHOPPING
+================================ */
+
+.shopping-list {
+
+    max-width:
+        800px;
+
+    margin:
+        auto;
+
+    display:
+        grid;
+
+    gap:
+        12px;
+
+}
+
+
+.shopping-item {
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+    background:
+        white;
+
+    border:
+        1px solid var(--border);
+
+    border-radius:
+        14px;
+
+    padding:
+        18px;
+
+}
+
+
+.shopping-item label {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        12px;
+
+}
+
+
+.shopping-item button {
+
+    background:
+        transparent;
+
+    font-size:
+        20px;
+
+    color:
+        #a33;
+
+}
+
+
+/* ===============================
+   PROFILE
+================================ */
+
+.profile-card {
+
+    max-width:
+        600px;
+
+    margin:
+        40px auto;
+
+    background:
+        white;
+
+    border-radius:
+        25px;
+
+    padding:
+        50px;
+
+    text-align:
+        center;
+
+    box-shadow:
+        var(--shadow);
+
+}
+
+
+.avatar {
+
+    width:
+        100px;
+
+    height:
+        100px;
+
+    margin:
+        0 auto 20px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        50%;
+
+    background:
+        var(--orange-light);
+
+    color:
+        var(--brown);
+
+    font-size:
+        40px;
+
+    font-weight:
+        700;
+
+}
+
+
+.avatar.has-photo {
+    overflow: hidden;
+    padding: 0;
+}
+
+.avatar.has-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-btn {
+    display: inline-block;
+    margin: -8px auto 22px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: var(--orange-light);
+    color: var(--brown);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.profile-card h1 {
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+}
+
+
+.profile-card p {
+
+    color:
+        var(--muted);
+
+    margin:
+        8px 0 30px;
+
+}
+
+
+.stats {
+
+    display:
+        flex;
+
+    justify-content:
+        center;
+
+    gap:
+        80px;
+
+    margin-bottom:
+        30px;
+
+}
+
+
+.stats div {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        5px;
+
+}
+
+
+.stats strong {
+
+    font-size:
+        28px;
+
+    color:
+        var(--brown);
+
+}
+
+
+.stats span {
+
+    color:
+        var(--muted);
+
+}
+
+
+/* ===============================
+   EMPTY
+================================ */
+
+.empty {
+
+    grid-column:
+        1 / -1;
+
+    text-align:
+        center;
+
+    padding:
+        70px 20px;
+
+}
+
+
+.empty-icon {
+
+    font-size:
+        50px;
+
+    margin-bottom:
+        15px;
+
+}
+
+
+/* ===============================
+   TOAST
+================================ */
+
+.toast {
+
+    position:
+        fixed;
+
+    bottom:
+        25px;
+
+    right:
+        25px;
+
+    background:
+        var(--brown-dark);
+
+    color:
+        white;
+
+    padding:
+        15px 22px;
+
+    border-radius:
+        12px;
+
+    transform:
+        translateY(100px);
+
+    opacity:
+        0;
+
+    transition:
+        .3s;
+
+    z-index:
+        999;
+
+}
+
+
+.toast.show {
+
+    opacity:
+        1;
+
+    transform:
+        translateY(0);
+
+}
+
+
+/* ===============================
+   DARK MODE
+================================ */
+
+body.dark {
+
+    --cream:
+        #1f1915;
+
+    --white:
+        #2b231e;
+
+    --text:
+        #f8eee5;
+
+    --muted:
+        #c2b3a7;
+
+    --border:
+        #47392f;
+
+    --orange-light:
+        #493528;
+
+}
+
+
+body.dark .navbar {
+
+    background:
+        rgba(
+            31,
+            25,
+            21,
+            .95
+        );
+
+}
+
+
+body.dark .recipe-card,
+body.dark .login-card,
+body.dark .profile-card,
+body.dark .ingredient,
+body.dark .shopping-item,
+body.dark .search-box input,
+body.dark .category-btn {
+
+    background:
+        #2b231e;
+
+    color:
+        var(--text);
+
+}
+
+
+body.dark .navbar nav button,
+body.dark .nav-actions button {
+    color: #f8eee5;
+}
+
+body.dark .navbar nav button:hover,
+body.dark .nav-actions button:hover {
+    background: #493528;
+}
+
+body.dark .text-btn,
+body.dark .detail-category {
+    color: #f0b36f;
+}
+
+body.dark .meta,
+body.dark .recipe-info small,
+body.dark .profile-card p {
+    color: #cdbdb0;
+}
+
+body.dark .category-btn {
+    border-color: #5b4739;
+}
+
+body.dark .category-btn:hover,
+body.dark .category-btn.active {
+    background: #d9904b;
+    color: #24170f;
+}
+
+body.dark .photo-btn {
+    background: #493528;
+    color: #f8eee5;
+}
+
+
+/* ===============================
+   RTL
+================================ */
+
+body.rtl {
+
+    direction:
+        rtl;
+
+}
+
+
+body.rtl .navbar {
+    direction: ltr;
+}
+
+body.rtl .navbar nav button,
+body.rtl .nav-actions button {
+    direction: rtl;
+}
+
+
+body.rtl .hero-content {
+
+    text-align:
+        right;
+
+}
+
+
+body.rtl .ingredient-quantity {
+
+    margin-left:
+        0;
+
+    margin-right:
+        auto;
+
+}
+
+
+/* ===============================
+   MOBILE
+================================ */
+
+@media (max-width: 900px) {
+
+    .navbar {
+
+        flex-wrap:
+            wrap;
+
+    }
+
+
+    .navbar nav {
+
+        order:
+            3;
+
+        width:
+            100%;
+
+        overflow-x:
+            auto;
+
+    }
+
+
+    .detail-header {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .landing-nav {
+
+        padding:
+            20px;
+
+    }
+
+
+    .hero {
+
+        padding:
+            0 20px;
+
+    }
+
+
+    main {
+
+        width:
+            92%;
+
+        padding:
+            35px 0;
+
+    }
+
+
+    .login-card {
+
+        padding:
+            30px 20px;
+
+    }
+
+
+    .profile-card {
+
+        padding:
+            35px 20px;
+
+    }
+
+
+    .stats {
+
+        gap:
+            40px;
+
+    }
+
+
+    .detail-header img {
+
+        height:
+            320px;
+
+    }
+
+}

@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Homemade Recipes</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     LANDING PAGE
+===================================================== -->
+
+<section id="landingPage" class="landing-page">
+
+    <nav class="landing-nav">
+
+        <div class="brand">
+            Homemade Recipes
+        </div>
+
+        <button
+            id="landingLogin"
+            class="outline-btn"
+            style="display: block !important; visibility: visible !important; opacity: 1 !important;"
+        >
+            Sign In
+        </button>
+
+    </nav>
+
+
+    <div class="hero">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">
+                COOK • ENJOY
+            </span>
+
+            <h1>
+                Homemade food,
+                <span>made with love.</span>
+            </h1>
+
+            <p>
+                Discover delicious homemade recipes,
+                save your favorites and enjoy cooking
+                something special every day.
+            </p>
+
+            <button
+                id="getStarted"
+                class="primary-btn"
+            >
+                Get Started
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     LOGIN PAGE
+===================================================== -->
+
+<section
+    id="loginPage"
+    class="login-page hidden"
+>
+
+    <div class="login-card">
+
+        <button
+            id="backLanding"
+            class="back-btn"
+        >
+            ← Back
+        </button>
+
+
+        <div class="login-brand">
+            Homemade Recipes
+        </div>
+
+
+        <h2>
+            Welcome!
+        </h2>
+
+        <p class="login-subtitle">
+            Create your cooking profile
+        </p>
+
+
+        <form id="loginForm">
+
+            <label>
+                Name
+            </label>
+
+            <input
+                id="nameInput"
+                type="text"
+                placeholder="Enter your name"
+                required
+            >
+
+
+            <label>
+                Email
+            </label>
+
+            <input
+                id="emailInput"
+                type="email"
+                placeholder="Enter your email"
+                required
+            >
+
+
+            <label>
+                Password
+            </label>
+
+            <input
+                id="passwordInput"
+                type="password"
+                placeholder="Enter your password"
+                required
+            >
+
+
+            <button
+                type="submit"
+                class="primary-btn full"
+            >
+                Continue
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     MAIN APP
+===================================================== -->
+
+<div
+    id="mainApp"
+    class="hidden"
+>
+
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+
+    <div class="brand">
+        Homemade Recipes
+    </div>
+
+
+    <nav>
+
+        <button data-page="home">
+            Home
+        </button>
+
+        <button data-page="recipes">
+            Recipes
+        </button>
+
+        <button data-page="saved">
+            Saved
+        </button>
+
+        <button data-page="shopping">
+            Shopping List
+        </button>
+
+        <button data-page="profile">
+            Profile
+        </button>
+
+    </nav>
+
+
+    <div class="nav-actions">
+
+        <button id="languageBtn">
+            عربي
+        </button>
+
+        <button id="darkModeBtn">
+            🌙
+        </button>
+
+    </div>
+
+</header>
+
+
+
+<main>
+
+
+<!-- =====================================================
+     HOME
+===================================================== -->
+
+<section
+    id="homePage"
+    class="page"
+>
+
+    <div class="welcome">
+
+
+        <h1>
+            Hello,
+            <span id="welcomeName">
+                User
+            </span>
+            👋
+        </h1>
+
+        <p>
+            What are you cooking today?
+        </p>
+
+    </div>
+
+
+    <div class="search-box">
+
+        <input
+            id="searchInput"
+            type="text"
+            placeholder="Search for a recipe..."
+        >
+
+        <span>
+            🔍
+        </span>
+
+    </div>
+
+
+    <div class="section-title">
+
+        <h2>
+            Explore Categories
+        </h2>
+
+    </div>
+
+
+    <div
+        id="homeCategories"
+        class="categories"
+    ></div>
+
+
+    <div class="section-heading">
+
+        <h2>
+            Popular Recipes
+        </h2>
+
+        <button
+            data-page="recipes"
+            class="text-btn"
+        >
+            View All
+        </button>
+
+    </div>
+
+
+    <div
+        id="homeRecipes"
+        class="recipe-grid"
+    ></div>
+
+</section>
+
+
+
+<!-- =====================================================
+     RECIPES
+===================================================== -->
+
+<section
+    id="recipesPage"
+    class="page hidden"
+>
+
+    <div class="page-heading">
+
+        <span class="eyebrow">
+            DISCOVER
+        </span>
+
+        <h1>
+            Recipes
+        </h1>
+
+        <p>
+            Find something delicious to make.
+        </p>
+
+    </div>
+
+
+    <div
+        id="recipeCategories"
+        class="categories"
+    ></div>
+
+
+    <div
+        id="recipesGrid"
+        class="recipe-grid"
+    ></div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SAVED
+===================================================== -->
+
+<section
+    id="savedPage"
+    class="page hidden"
+>
+
+    <div class="page-heading">
+
+        <span class="eyebrow">
+            YOUR FAVORITES
+        </span>
+
+        <h1>
+            Saved Recipes ❤️
+        </h1>
+
+    </div>
+
+
+    <div
+        id="savedGrid"
+        class="recipe-grid"
+    ></div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SHOPPING LIST
+===================================================== -->
+
+<section
+    id="shoppingPage"
+    class="page hidden"
+>
+
+    <div class="page-heading">
+
+        <span class="eyebrow">
+            DON'T FORGET ANYTHING
+        </span>
+
+        <h1>
+            Shopping List 🛒
+        </h1>
+
+    </div>
+
+
+    <div
+        id="shoppingList"
+        class="shopping-list"
+    ></div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PROFILE
+===================================================== -->
+
+<section
+    id="profilePage"
+    class="page hidden"
+>
+
+    <div class="profile-card">
+
+        <div
+            id="profileInitial"
+            class="avatar"
+        >
+            U
+        </div>
+
+        <label
+            for="profilePhotoInput"
+            id="changePhotoBtn"
+            class="photo-btn"
+        >
+            Change Photo
+        </label>
+
+        <input
+            id="profilePhotoInput"
+            type="file"
+            accept="image/*"
+            hidden
+        >
+
+
+        <h1 id="profileName">
+            User
+        </h1>
+
+
+        <p id="profileEmail">
+            email@example.com
+        </p>
+
+
+        <div class="stats">
+
+            <div>
+
+                <strong id="savedCount">
+                    0
+                </strong>
+
+                <span>
+                    Saved
+                </span>
+
+            </div>
+
+
+            <div>
+
+                <strong id="shoppingCount">
+                    0
+                </strong>
+
+                <span>
+                    Shopping
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <button
+            id="logoutBtn"
+            class="outline-btn"
+        >
+            Log Out
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     RECIPE DETAILS
+===================================================== -->
+
+<section
+    id="recipeDetailsPage"
+    class="page hidden"
+>
+
+    <button
+        id="backRecipes"
+        class="back-btn"
+    >
+        ← Back to Recipes
+    </button>
+
+
+    <div id="recipeDetails"></div>
+
+</section>
+
+
+</main>
+
+</div>
+
+
+
+<!-- TOAST -->
+
+<div
+    id="toast"
+    class="toast"
+></div>
+
+
+
+<script src="recipe.js"></script>
+<script src="app.js"></script>
+
+</body>
+
+</html>
